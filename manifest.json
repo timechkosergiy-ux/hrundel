@@ -5,7 +5,8 @@
   "display": "standalone",
   "background_color": "#FBF0EA",
   "theme_color": "#E6A3A9",
-"icons": [
-  { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-  { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-]
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
