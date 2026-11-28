@@ -5,11 +5,7 @@
   "display": "standalone",
   "background_color": "#FBF0EA",
   "theme_color": "#E6A3A9",
-  "icons": [
-    {
-      "src": "Pacetko_Schedule_text_design_6bd38de0_2K%20%283%29.jpg",
-      "sizes": "512x512",
-      "type": "image/jpeg"
-    }
-  ]
-}
+"icons": [
+  { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+]
